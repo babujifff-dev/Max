@@ -1,0 +1,6 @@
+{
+  "name": "Max",
+  "description": "An AI voice assistant for Android supporting wake word, Gemini AI, and automated actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
